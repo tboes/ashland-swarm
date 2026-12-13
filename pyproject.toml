@@ -25,6 +25,9 @@ dependencies = [
     "numpy",
     "pandas",
     "scikit-learn",
+    "torch>=2.15.0",
+    "torchrl>=0.15.0",
+    "tensordict>=0.15.7",
 ]
 
 [project.optional-dependencies]
@@ -62,3 +65,11 @@ extend-select = ["I"]
 [tool.ruff.lint.isort]
 known-first-party = ["lib_ashland_swarm"]
 force-sort-within-sections = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
