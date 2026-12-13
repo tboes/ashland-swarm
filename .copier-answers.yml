@@ -1,0 +1,27 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: v1.3.22
+_src_path: gh:stellarshenson/copier-data-science
+ai_assistant: []
+author_name: Taylor Boes
+custom_config: ''
+dataset_storage: none
+dependency_file: pyproject.toml
+description: Dissertation project. MARL to find Ponderosa Pine planting sites in post-fire
+    landscapes.
+docker_support: 'No'
+docs: mkdocs
+env_encryption: 'No'
+env_name: ashland-swarm
+environment_manager: uv
+git_init: 'Yes'
+jupyter_kernel_support: 'Yes'
+linting_and_formatting: ruff
+module_name: lib_ashland_swarm
+open_source_license: MIT
+package_repository: none
+project_name: ashland-swarm
+pydata_packages: basic
+python_version_choice: '3.12'
+repo_name: ashland-swarm
+scaffold_agents: 'No'
+testing_framework: pytest
